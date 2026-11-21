@@ -27,18 +27,18 @@
         "publish"
     ],
     "devDependencies": {
-        "@bwat47/joplin-plugin-scripts": "^1.6.0",
+        "@bwat47/joplin-plugin-scripts": "^1.8.0",
         "@codemirror/language": "6.12.3",
         "@codemirror/state": "6.7.1",
         "@codemirror/view": "6.43.14",
         "@lezer/common": "1.5.0",
         "@lezer/markdown": "1.6.3",
         "@types/node": "^24.19.2",
-        "fallow": "^3.43.0",
-        "oxfmt": "^0.78.0",
-        "oxlint": "^1.93.0",
-        "oxlint-tsgolint": "^7.0.2007",
+        "fallow": "^3.45.0",
+        "oxfmt": "^0.79.0",
+        "oxlint": "^1.94.0",
+        "oxlint-tsgolint": "^7.0.2008",
         "typescript": "^7.0.2",
-        "vitest": "^5.1.0"
+        "vitest": "^5.1.1"
     }
 }
